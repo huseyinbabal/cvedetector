@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T21:35:10.421180941Z",
+  "generatedAt": "2026-12-03T02:42:43.395860498Z",
   "products": [
     {
       "id": "airflow",
@@ -749,8 +749,8 @@
         "docker.io/burakince/mlflow"
       ],
       "shard": "products/mlflow.json",
-      "sha256": "74ba40a132f798a6b7d1669c8fd51c5db0237f7f7bc5a19c755007cbae6b76fa",
-      "vulnCount": 72
+      "sha256": "15c0b0372864e254fdb74ceb5201b8a3606b263a461fccd0fc1cb60169b41b16",
+      "vulnCount": 73
     },
     {
       "id": "mongo-express",
@@ -813,8 +813,8 @@
         "docker.io/bitnami/nats"
       ],
       "shard": "products/nats.json",
-      "sha256": "a616c97381d993f138b789017e761c3b5a75978b7b518a56d18f2e7848b305fd",
-      "vulnCount": 34
+      "sha256": "577962eef9a0d255024a8d5f42bed57f24c4459167839517e51f4ecadcf5fef9",
+      "vulnCount": 35
     },
     {
       "id": "neo4j",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "b29089330ab726b3003338d7b2f760f37898a41b4d981d2ffd6a729ea68579d9"
+    "sha256": "3ba013f335b690d6bb2d0da67f1fac427874d93615fa79f446c570c17cddc3ec"
   }
 }

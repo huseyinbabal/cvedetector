@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "added": [
+    {
+      "product": "mlflow",
+      "id": "CVE-2026-142248",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "nats",
+      "id": "CVE-2026-58250",
+      "severity": "HIGH"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
