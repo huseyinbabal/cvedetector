@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:42:43.395860498Z",
+  "generatedAt": "2026-12-04T04:39:02.019372605Z",
   "products": [
     {
       "id": "airflow",
@@ -269,8 +269,8 @@
         "mcr.microsoft.com/dotnet/runtime"
       ],
       "shard": "products/dotnet.json",
-      "sha256": "85e4ebbbef4447cb0418535a7d091f9387153e82336f4a6b2e2d5746ca3133a9",
-      "vulnCount": 165
+      "sha256": "facb28d1e779a1e1b2eff25f7c32fb509d024fb0c0c4355b9530dadf243350f8",
+      "vulnCount": 166
     },
     {
       "id": "dragonfly",
@@ -928,8 +928,8 @@
         "docker.io/openfga/openfga"
       ],
       "shard": "products/openfga.json",
-      "sha256": "ca2090320e68f5a5750ce7379b1666cc12bfcc1d8d6e66e4eed9c75b3c7f8ff7",
-      "vulnCount": 26
+      "sha256": "3edc4b1e2593054d8d98468d1f21e2d6e9aafcd7dc2a65be95117ad5fd5c41f0",
+      "vulnCount": 27
     },
     {
       "id": "openldap",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "3ba013f335b690d6bb2d0da67f1fac427874d93615fa79f446c570c17cddc3ec"
+    "sha256": "67a984a1f89d69f4875963d0f55802d4db0b6135675331c08b0f588566c781e8"
   }
 }

@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-105016",
+      "severity": "CRITICAL"
+    },
+    {
+      "product": "openfga",
+      "id": "CVE-2026-137181",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
