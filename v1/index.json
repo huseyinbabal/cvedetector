@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T04:39:02.019372605Z",
+  "generatedAt": "2026-12-05T12:18:26.032485223Z",
   "products": [
     {
       "id": "airflow",
@@ -52,7 +52,7 @@
         "quay.io/argoproj/argocd"
       ],
       "shard": "products/argo-cd.json",
-      "sha256": "c30cb25e4d649191199ad34469b908e76cd60679fadf08466364e152f8e2c968",
+      "sha256": "2099681f296e1671b517df5c5389db4857040071c3e248360e46268d2b82cc81",
       "vulnCount": 48
     },
     {
@@ -378,8 +378,8 @@
         "docker.io/bitnami/fluent-bit"
       ],
       "shard": "products/fluent-bit.json",
-      "sha256": "febb063c3657fce14cdc2ac7f82161cd6f4b84f6a1b4ebb6f0b4cf5dfdb997ee",
-      "vulnCount": 16
+      "sha256": "6b60e46c61f7f82a5823e82496f012af01c040466f5e8223b7c1aaf8b3ca6014",
+      "vulnCount": 18
     },
     {
       "id": "fluentd",
@@ -434,7 +434,7 @@
         "docker.io/bitnami/golang"
       ],
       "shard": "products/golang.json",
-      "sha256": "adde304eecf4cfabff2462412331cfc8150a4b582dc617b05385f0902965e9f4",
+      "sha256": "bfa810c58b828f0850f7eb05d7d566ade184948dc68a399a7dc4a88467b1e818",
       "vulnCount": 171
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "67a984a1f89d69f4875963d0f55802d4db0b6135675331c08b0f588566c781e8"
+    "sha256": "243ec83c3e03eafed4d88d71d35abe7da89622b60cb00125f34c773669648fed"
   }
 }

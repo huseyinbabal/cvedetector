@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "added": [
+    {
+      "product": "argo-cd",
+      "id": "CVE-2026-145491",
+      "severity": "CRITICAL"
+    },
+    {
+      "product": "fluent-bit",
+      "id": "CVE-2025-29477",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "fluent-bit",
+      "id": "CVE-2025-29478",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [
+    {
+      "product": "golang",
+      "id": "CVE-2026-32281",
+      "severity": "HIGH",
+      "fields": [
+        "affected"
+      ]
+    }
+  ],
+  "removed": [
+    {
+      "product": "argo-cd",
+      "id": "CVE-2026-77459",
+      "severity": "CRITICAL"
+    }
+  ]
+}
