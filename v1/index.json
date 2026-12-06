@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:18:26.032485223Z",
+  "generatedAt": "2026-12-06T12:15:07.992982205Z",
   "products": [
     {
       "id": "airflow",
@@ -557,8 +557,8 @@
         "gcr.io/istio-release/pilot"
       ],
       "shard": "products/istio.json",
-      "sha256": "61fb65f4b8e2300f614711ac4c1729ecd449af44d931aa8c281877a84655c99a",
-      "vulnCount": 10
+      "sha256": "b908ae6831a5c5daa512adf51f77519902b08e1cf71e06f1fe72f6cee1e15671",
+      "vulnCount": 27
     },
     {
       "id": "jaeger",
