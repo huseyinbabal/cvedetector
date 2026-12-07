@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-07",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-120796",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

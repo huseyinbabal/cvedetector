@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T12:15:07.992982205Z",
+  "generatedAt": "2026-12-07T13:51:38.351884057Z",
   "products": [
     {
       "id": "airflow",
@@ -269,8 +269,8 @@
         "mcr.microsoft.com/dotnet/runtime"
       ],
       "shard": "products/dotnet.json",
-      "sha256": "facb28d1e779a1e1b2eff25f7c32fb509d024fb0c0c4355b9530dadf243350f8",
-      "vulnCount": 166
+      "sha256": "5746070aa9c0c3a3aa21e0bdf4ee9b7de9dc43ee7adcc56d45e4981dc7e99543",
+      "vulnCount": 167
     },
     {
       "id": "dragonfly",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "243ec83c3e03eafed4d88d71d35abe7da89622b60cb00125f34c773669648fed"
+    "sha256": "7c112b6b52ad000b39335a8f8b6e4dd5f94d6d4dcf63de96bd0c2c061354351e"
   }
 }
