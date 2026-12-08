@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-08",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-118745",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-118746",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-118747",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-118748",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-118749",
+      "severity": "HIGH"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-101358",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-104717",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-104902",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-107633",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-112203",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-115219",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-115736",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-119452",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-121948",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-122045",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-122226",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-125920",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-129982",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-131867",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-132102",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-132156",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-132794",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-132822",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-135221",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-135636",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-16744",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-17194",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-81336",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116304",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116306",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116309",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116317",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116319",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116321",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116328",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-116335",
+      "severity": "HIGH"
+    },
+    {
+      "product": "postgresql",
+      "id": "CVE-2026-14661",
+      "severity": "HIGH"
+    }
+  ],
+  "updated": [
+    {
+      "product": "redis",
+      "id": "CVE-2026-23479",
+      "severity": "HIGH",
+      "fields": [
+        "affected"
+      ]
+    },
+    {
+      "product": "redis",
+      "id": "CVE-2026-23631",
+      "severity": "HIGH",
+      "fields": [
+        "affected"
+      ]
+    },
+    {
+      "product": "redis",
+      "id": "CVE-2026-25243",
+      "severity": "HIGH",
+      "fields": [
+        "affected"
+      ]
+    }
+  ],
+  "removed": []
+}

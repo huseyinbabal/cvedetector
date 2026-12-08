@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:51:38.351884057Z",
+  "generatedAt": "2026-12-08T14:46:21.511581515Z",
   "products": [
     {
       "id": "airflow",
@@ -269,8 +269,8 @@
         "mcr.microsoft.com/dotnet/runtime"
       ],
       "shard": "products/dotnet.json",
-      "sha256": "5746070aa9c0c3a3aa21e0bdf4ee9b7de9dc43ee7adcc56d45e4981dc7e99543",
-      "vulnCount": 167
+      "sha256": "a3a96d4444eb31790c8975830b33679760289f068cf8ea7ef003a9fb813952f1",
+      "vulnCount": 172
     },
     {
       "id": "dragonfly",
@@ -423,8 +423,8 @@
         "docker.io/gitlab/gitlab-ee"
       ],
       "shard": "products/gitlab.json",
-      "sha256": "aa6bd547f69515a0f1fb56749b8dfe94bc9465360126ef21ffa7a70a389c8409",
-      "vulnCount": 1507
+      "sha256": "745e9fdbdfd541cf91ec448edc319a93022afec79c2289e8738beb3dc10282ae",
+      "vulnCount": 1530
     },
     {
       "id": "golang",
@@ -1016,8 +1016,8 @@
       ],
       "minSegments": 2,
       "shard": "products/postgresql.json",
-      "sha256": "f51eae6e494e171ab1feea552f3b4e277b78f5b8244d1189c0fc09ad69762080",
-      "vulnCount": 202
+      "sha256": "31b3cfc610ab57ad5a1f578f5b57e76c83403b054c203a4f134e45b169050ff5",
+      "vulnCount": 211
     },
     {
       "id": "prometheus",
@@ -1075,7 +1075,7 @@
         "public.ecr.aws/docker/library/redis"
       ],
       "shard": "products/redis.json",
-      "sha256": "3e85985d20096ffbe7f833f3d8a8dba74d6d553dc456b2da82634175ca391ec6",
+      "sha256": "fb45e71e4462ebee8a3e008ad3593236edb43fc77e27387b4d53ef95979a25e6",
       "vulnCount": 44
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "7c112b6b52ad000b39335a8f8b6e4dd5f94d6d4dcf63de96bd0c2c061354351e"
+    "sha256": "256840da181f42604ed60e57e4de8cdafda6e62b08cb12c0c1376a72e5b01d10"
   }
 }
