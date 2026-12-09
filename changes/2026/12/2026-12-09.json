@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-114154",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-85363",
+      "severity": "CRITICAL"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-87697",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96224",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96225",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96229",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96231",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96232",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96234",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96235",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96237",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-96238",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-128849",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-129252",
+      "severity": "HIGH"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-129253",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-85778",
+      "severity": "HIGH"
+    }
+  ],
+  "updated": [
+    {
+      "product": "mlflow",
+      "id": "CVE-2026-64849",
+      "severity": "HIGH",
+      "kev": true,
+      "fields": [
+        "severity",
+        "cvss",
+        "affected",
+        "summary"
+      ]
+    }
+  ],
+  "removed": []
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:46:21.511581515Z",
+  "generatedAt": "2026-12-09T17:09:16.340176067Z",
   "products": [
     {
       "id": "airflow",
@@ -269,8 +269,8 @@
         "mcr.microsoft.com/dotnet/runtime"
       ],
       "shard": "products/dotnet.json",
-      "sha256": "a3a96d4444eb31790c8975830b33679760289f068cf8ea7ef003a9fb813952f1",
-      "vulnCount": 172
+      "sha256": "6f1475fca7c5529241dba186beb032515a361e8d880deb28675829e510b617f2",
+      "vulnCount": 184
     },
     {
       "id": "dragonfly",
@@ -423,8 +423,8 @@
         "docker.io/gitlab/gitlab-ee"
       ],
       "shard": "products/gitlab.json",
-      "sha256": "745e9fdbdfd541cf91ec448edc319a93022afec79c2289e8738beb3dc10282ae",
-      "vulnCount": 1530
+      "sha256": "ceae87fd208a77b0d5e66daf6e1530fccfd143c5f2f141086155c0073327220f",
+      "vulnCount": 1534
     },
     {
       "id": "golang",
@@ -749,7 +749,7 @@
         "docker.io/burakince/mlflow"
       ],
       "shard": "products/mlflow.json",
-      "sha256": "15c0b0372864e254fdb74ceb5201b8a3606b263a461fccd0fc1cb60169b41b16",
+      "sha256": "39acc54c575253a0366e09df21d19d0f883efaa79643b177081f7335dc30cb99",
       "vulnCount": 73
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "256840da181f42604ed60e57e4de8cdafda6e62b08cb12c0c1376a72e5b01d10"
+    "sha256": "44a3f4c18dcd763696e0767d589d26c58bdf882c5278a4d729f57cc2234d11b3"
   }
 }
