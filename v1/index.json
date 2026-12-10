@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:09:16.340176067Z",
+  "generatedAt": "2026-12-10T18:39:31.467063617Z",
   "products": [
     {
       "id": "airflow",
@@ -269,8 +269,8 @@
         "mcr.microsoft.com/dotnet/runtime"
       ],
       "shard": "products/dotnet.json",
-      "sha256": "6f1475fca7c5529241dba186beb032515a361e8d880deb28675829e510b617f2",
-      "vulnCount": 184
+      "sha256": "798e991e2cedda8eb4c4ef45d9557fa1d7dc1a36b9ca14a77d0378deab2949ec",
+      "vulnCount": 185
     },
     {
       "id": "dragonfly",
@@ -423,8 +423,8 @@
         "docker.io/gitlab/gitlab-ee"
       ],
       "shard": "products/gitlab.json",
-      "sha256": "ceae87fd208a77b0d5e66daf6e1530fccfd143c5f2f141086155c0073327220f",
-      "vulnCount": 1534
+      "sha256": "d8a9305421ca9b581c6d3de2dc58b9fef6874b5693f17d1b296176735e6cbc9f",
+      "vulnCount": 1537
     },
     {
       "id": "golang",
@@ -728,8 +728,8 @@
         "docker.io/mattermost/mattermost-enterprise-edition"
       ],
       "shard": "products/mattermost.json",
-      "sha256": "e9049241094c1207c82b476fa4232c0152f016ec4939c5d6695b24c4481ab90d",
-      "vulnCount": 506
+      "sha256": "d6c950fdec4b1802ded1636ca91aab181c64014087cf37e2f416f9498b875f5d",
+      "vulnCount": 517
     },
     {
       "id": "memcached",
@@ -771,8 +771,8 @@
         "docker.io/bitnamilegacy/mongodb"
       ],
       "shard": "products/mongodb.json",
-      "sha256": "cb313faca9370d58432528f73e7c662a248ab60ea171300686d36cbf8af7f55e",
-      "vulnCount": 188
+      "sha256": "b9a7783702f33936f992899a2cd276a079aabde91685c63c7f72bd8b2846a6a8",
+      "vulnCount": 189
     },
     {
       "id": "mosquitto",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "44a3f4c18dcd763696e0767d589d26c58bdf882c5278a4d729f57cc2234d11b3"
+    "sha256": "c1834952475beff40f64a64c3a24811997e3e6c1af7b3855cae79be57dd989ca"
   }
 }

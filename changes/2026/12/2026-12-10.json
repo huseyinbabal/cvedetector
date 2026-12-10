@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-109475",
+      "severity": "HIGH"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-18241",
+      "severity": "HIGH"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-18491",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-97187",
+      "severity": "HIGH"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-16021",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-16050",
+      "severity": "LOW"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-17537",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-17575",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18045",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18075",
+      "severity": "LOW"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18079",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18396",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18399",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18476",
+      "severity": "LOW"
+    },
+    {
+      "product": "mattermost",
+      "id": "CVE-2026-18553",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-104004",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
