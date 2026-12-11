@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-11",
+  "added": [
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-104934",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-105739",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-108150",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-108153",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-108154",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-108155",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-110750",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-110990",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-111747",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-115428",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-11768",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-118961",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-121533",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-123142",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-126141",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-129321",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-16545",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-16609",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [
+    {
+      "product": "istio",
+      "id": "CVE-2026-144418",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-144419",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-144420",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-144421",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145236",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145237",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145238",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145239",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145240",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145364",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145366",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145367",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145368",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145369",
+      "severity": "MEDIUM",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145370",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145371",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "istio",
+      "id": "CVE-2026-145372",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "nats",
+      "id": "CVE-2026-58250",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    },
+    {
+      "product": "traefik",
+      "id": "CVE-2026-121966",
+      "severity": "HIGH",
+      "fields": [
+        "aliases",
+        "references"
+      ]
+    }
+  ],
+  "removed": []
+}

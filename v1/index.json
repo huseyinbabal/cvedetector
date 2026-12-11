@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:39:31.467063617Z",
+  "generatedAt": "2026-12-11T19:56:07.844430179Z",
   "products": [
     {
       "id": "airflow",
@@ -423,8 +423,8 @@
         "docker.io/gitlab/gitlab-ee"
       ],
       "shard": "products/gitlab.json",
-      "sha256": "d8a9305421ca9b581c6d3de2dc58b9fef6874b5693f17d1b296176735e6cbc9f",
-      "vulnCount": 1537
+      "sha256": "bb21d24296e02271ea0b679764d1752d4d2fe860cd8e64e95bcb3d2c5b184518",
+      "vulnCount": 1555
     },
     {
       "id": "golang",
@@ -557,7 +557,7 @@
         "gcr.io/istio-release/pilot"
       ],
       "shard": "products/istio.json",
-      "sha256": "b908ae6831a5c5daa512adf51f77519902b08e1cf71e06f1fe72f6cee1e15671",
+      "sha256": "5d874ca00743fae612d78a3de4d18a167ff736f75bedce2d8af322b831666dbc",
       "vulnCount": 27
     },
     {
@@ -813,7 +813,7 @@
         "docker.io/bitnami/nats"
       ],
       "shard": "products/nats.json",
-      "sha256": "577962eef9a0d255024a8d5f42bed57f24c4459167839517e51f4ecadcf5fef9",
+      "sha256": "5d326bdbd5a42fe1a9bf4e8489fedd477373e47b4f47d1480aa03205e4dee7c7",
       "vulnCount": 35
     },
     {
@@ -1182,7 +1182,7 @@
         "docker.io/traefik/traefik"
       ],
       "shard": "products/traefik.json",
-      "sha256": "406c8289563aadd68f6bb9bfb154c0d4d5978c3c1f28c73efb669f10eba889e8",
+      "sha256": "88e1a94f3e939a0421f95aa826dcb4787ed4fdca27449290143581602fc7b825",
       "vulnCount": 70
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "c1834952475beff40f64a64c3a24811997e3e6c1af7b3855cae79be57dd989ca"
+    "sha256": "5b11df544f796531f6fe11f6ddbbc127f5923e95b4f106037909f990314538fc"
   }
 }
