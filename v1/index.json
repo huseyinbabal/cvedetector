@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T19:56:07.844430179Z",
+  "generatedAt": "2026-12-12T18:36:23.576491179Z",
   "products": [
     {
       "id": "airflow",
@@ -771,8 +771,8 @@
         "docker.io/bitnamilegacy/mongodb"
       ],
       "shard": "products/mongodb.json",
-      "sha256": "b9a7783702f33936f992899a2cd276a079aabde91685c63c7f72bd8b2846a6a8",
-      "vulnCount": 189
+      "sha256": "c7a431861b55dcc2bdb69b78450b71fbfb3c9666d51e75af55ff3676cc445125",
+      "vulnCount": 190
     },
     {
       "id": "mosquitto",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "5b11df544f796531f6fe11f6ddbbc127f5923e95b4f106037909f990314538fc"
+    "sha256": "39a5de279c24262a7bfd3891b2fe1a30ff021aca4bbbe34953ee188fa3b101b4"
   }
 }

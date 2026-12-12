@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-12",
+  "added": [
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120803",
+      "severity": "HIGH"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
