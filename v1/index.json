@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:36:23.576491179Z",
+  "generatedAt": "2026-12-13T18:07:50.427457808Z",
   "products": [
     {
       "id": "airflow",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "39a5de279c24262a7bfd3891b2fe1a30ff021aca4bbbe34953ee188fa3b101b4"
+    "sha256": "a80c38ce340c2250549eb0b015f27c9914972b36148c4ff2ab299d11c0c7592f"
   }
 }
