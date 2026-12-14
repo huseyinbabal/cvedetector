@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "added": [
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-102494",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-102907",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-103689",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-107339",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-108294",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-115218",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-13349",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-135063",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-137125",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-139868",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-140331",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-146781",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-18735",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-19227",
+      "severity": "LOW"
+    },
+    {
+      "product": "gitlab",
+      "id": "CVE-2026-92884",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}

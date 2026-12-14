@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T18:07:50.427457808Z",
+  "generatedAt": "2026-12-14T19:40:05.123008966Z",
   "products": [
     {
       "id": "airflow",
@@ -423,8 +423,8 @@
         "docker.io/gitlab/gitlab-ee"
       ],
       "shard": "products/gitlab.json",
-      "sha256": "bb21d24296e02271ea0b679764d1752d4d2fe860cd8e64e95bcb3d2c5b184518",
-      "vulnCount": 1555
+      "sha256": "75ac38e7fd64c7bd317e714eaf7db3e9e6baf6d8d3fe6fe6223dfa17de3baec8",
+      "vulnCount": 1570
     },
     {
       "id": "golang",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "a80c38ce340c2250549eb0b015f27c9914972b36148c4ff2ab299d11c0c7592f"
+    "sha256": "9c98d0f63e277560ccb9d53a14cc4656ad6fa96ec88701008fa3ae7477b34c02"
   }
 }
