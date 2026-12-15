@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-15",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-114150",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-114151",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-114152",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-114158",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-114159",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-70197",
+      "severity": "HIGH"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-84008",
+      "severity": "HIGH"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
