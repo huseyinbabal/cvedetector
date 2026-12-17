@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:30:40.090953648Z",
+  "generatedAt": "2026-12-17T10:10:48.203011586Z",
   "products": [
     {
       "id": "airflow",
@@ -52,7 +52,7 @@
         "quay.io/argoproj/argocd"
       ],
       "shard": "products/argo-cd.json",
-      "sha256": "2099681f296e1671b517df5c5389db4857040071c3e248360e46268d2b82cc81",
+      "sha256": "6f730e0e531be06bd1c5540debfa1660b78494cf11a19c0627fc0f2b741d7156",
       "vulnCount": 48
     },
     {
@@ -269,8 +269,8 @@
         "mcr.microsoft.com/dotnet/runtime"
       ],
       "shard": "products/dotnet.json",
-      "sha256": "569529a61408cff24f08f2050315adc0e795c15ea6227dcd6843e6fc305ce5d1",
-      "vulnCount": 192
+      "sha256": "9a7ffe3d2a577d178e3de5e77c2880ecfffdb031d2061f7e7590e5b65db97448",
+      "vulnCount": 193
     },
     {
       "id": "dragonfly",
@@ -447,7 +447,7 @@
         "docker.io/bitnami/grafana"
       ],
       "shard": "products/grafana.json",
-      "sha256": "eeeecc06c11ff5b405f9f2df2caf472c82b4f54d6745a6bf13220f99836980a4",
+      "sha256": "f883677728793b54543b4f1da0c9800a66fb74fdfff833ccd625ee72874fc382",
       "vulnCount": 104
     },
     {
@@ -503,7 +503,7 @@
         "docker.io/bitnami/apache"
       ],
       "shard": "products/httpd.json",
-      "sha256": "27a70804d333fc24a5a93f5417ca78a80a2ce3470d7fc3e90277c34d3f6095b9",
+      "sha256": "5b268c7f730d8fec9c1c18db53395a798d9f8946a74457dd710370ca48d25a85",
       "vulnCount": 344
     },
     {
@@ -1171,7 +1171,7 @@
         "docker.io/bitnami/tomcat"
       ],
       "shard": "products/tomcat.json",
-      "sha256": "18acdb214e21b7c06cb1a0fdd3ec6165c5deac1df95a9b1e37cd0b981283fe4e",
+      "sha256": "e916fd78fa908ea8c98f0017d2066083269e1dce8eba661350431e895b82aa39",
       "vulnCount": 272
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "3ccce5577a4ec88ead97eddeb02c906e551c2bf6b3e13dd45a3dbd38816df798"
+    "sha256": "a5bd1c4a5e3f9abf393704ef0d36a7571d76179e9ea9a309a4c7d8f642f339bd"
   }
 }

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-17",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-70190",
+      "severity": "HIGH"
+    }
+  ],
+  "updated": [
+    {
+      "product": "argo-cd",
+      "id": "CVE-2024-37152",
+      "severity": "UNKNOWN",
+      "kev": true,
+      "fields": [
+        "kev"
+      ]
+    },
+    {
+      "product": "grafana",
+      "id": "CVE-2025-4123",
+      "severity": "MEDIUM",
+      "kev": true,
+      "fields": [
+        "kev",
+        "references"
+      ]
+    },
+    {
+      "product": "httpd",
+      "id": "CVE-2024-38474",
+      "severity": "CRITICAL",
+      "kev": true,
+      "fields": [
+        "kev"
+      ]
+    },
+    {
+      "product": "tomcat",
+      "id": "CVE-2023-45648",
+      "severity": "MEDIUM",
+      "kev": true,
+      "fields": [
+        "kev"
+      ]
+    }
+  ],
+  "removed": []
+}
