@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-18",
+  "added": [],
+  "updated": [
+    {
+      "product": "argo-cd",
+      "id": "CVE-2024-37152",
+      "severity": "MEDIUM",
+      "kev": true,
+      "fields": [
+        "severity",
+        "cvss",
+        "summary",
+        "aliases",
+        "references"
+      ]
+    }
+  ],
+  "removed": [
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-13067",
+      "severity": "MEDIUM"
+    }
+  ]
+}
