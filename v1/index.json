@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:57:27.90366153Z",
+  "generatedAt": "2026-12-19T09:33:26.184589168Z",
   "products": [
     {
       "id": "airflow",
@@ -289,8 +289,8 @@
         "docker.io/library/drupal"
       ],
       "shard": "products/drupal.json",
-      "sha256": "e0ade1f4229f1373c20e4dba683d6d71fb2d8fb21195c0ac1b097a3d49b7f2db",
-      "vulnCount": 280
+      "sha256": "03cd7a5940ff390b379f505227b504db704ac79e630c4e572d6cd8a0f30330c4",
+      "vulnCount": 281
     },
     {
       "id": "elasticsearch",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "21eccd5a3c5bf02f7956cde585ae32c78c7a513f8cb620566aabc846dd6bcd00"
+    "sha256": "fa3f7d4823a2c07cb89d4d832d0c45976698ac2b5fc44c2c36a9f438a3b9d248"
   }
 }

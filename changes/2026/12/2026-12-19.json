@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-19",
+  "added": [
+    {
+      "product": "drupal",
+      "id": "CVE-2026-154269",
+      "severity": "MEDIUM",
+      "kev": true
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
