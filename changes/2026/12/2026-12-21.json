@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-21",
+  "added": [],
+  "updated": [
+    {
+      "product": "argo-cd",
+      "id": "CVE-2026-145491",
+      "severity": "CRITICAL",
+      "fields": [
+        "aliases"
+      ]
+    }
+  ],
+  "removed": []
+}

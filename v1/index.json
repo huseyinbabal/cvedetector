@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T09:41:32.371304973Z",
+  "generatedAt": "2026-12-21T10:58:38.433908345Z",
   "products": [
     {
       "id": "airflow",
@@ -52,7 +52,7 @@
         "quay.io/argoproj/argocd"
       ],
       "shard": "products/argo-cd.json",
-      "sha256": "4617b9394aec1502afa980662bd865a93a3228f82b3c8f5bab51afcca16ca49d",
+      "sha256": "72e537466c3710c88f63f6cd12f709340188ab6da8e98ad5e0af58bf2bc10466",
       "vulnCount": 48
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "bdc963878ef85be4873a751ffeb76490959261cc90a9b984aabc2d02b5940c72"
+    "sha256": "ed0f73ca1584309790ee086ba69472d99391c281a662630fb74463814d6d84c9"
   }
 }
