@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "added": [
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-103965",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120804",
+      "severity": "HIGH"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120805",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120806",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120807",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120808",
+      "severity": "HIGH"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120809",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-120810",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "mongodb",
+      "id": "CVE-2026-96297",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [
+    {
+      "product": "httpd",
+      "id": "CVE-2026-56449",
+      "severity": "HIGH",
+      "fields": [
+        "affected"
+      ]
+    },
+    {
+      "product": "python",
+      "id": "CVE-2025-12781",
+      "severity": "MEDIUM",
+      "fields": [
+        "references"
+      ]
+    }
+  ],
+  "removed": []
+}

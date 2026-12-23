@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T10:34:42.056438341Z",
+  "generatedAt": "2026-12-23T10:28:03.569025387Z",
   "products": [
     {
       "id": "airflow",
@@ -503,7 +503,7 @@
         "docker.io/bitnami/apache"
       ],
       "shard": "products/httpd.json",
-      "sha256": "5b268c7f730d8fec9c1c18db53395a798d9f8946a74457dd710370ca48d25a85",
+      "sha256": "0b50151ae11327fe1f95190e760a63284f9a3116c22ae2656fcec3d6d2c33cd3",
       "vulnCount": 344
     },
     {
@@ -771,8 +771,8 @@
         "docker.io/bitnamilegacy/mongodb"
       ],
       "shard": "products/mongodb.json",
-      "sha256": "8898d0e54a16bce3f1ede97f184d67700cb13a8d3125b022a71fc208d91a3c8e",
-      "vulnCount": 189
+      "sha256": "f3f6e7b1d66520413a614e35a9484312e3c8892fe7760c16fbd0331a06b5ec50",
+      "vulnCount": 198
     },
     {
       "id": "mosquitto",
@@ -1039,7 +1039,7 @@
         "docker.io/bitnami/python"
       ],
       "shard": "products/python.json",
-      "sha256": "834edb7a254ff6d01c961b36e004205678d777f7d2f05a81b2856989118edcba",
+      "sha256": "afcbd50cc61f91f334200265145e66d04521a6d1e8315d0b9ce52dc4a7501809",
       "vulnCount": 143
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "ad62d8a6d91417fb30766d7e4645f08d0015dfcac89cee97ad3f75616878f549"
+    "sha256": "55e358297e6506bd767549c9576d3c187642fc56067c9b4b5ee300163126d403"
   }
 }
