@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24",
+  "added": [],
+  "updated": [
+    {
+      "product": "gitea",
+      "id": "CVE-2026-60004",
+      "severity": "CRITICAL",
+      "kev": true,
+      "fields": [
+        "summary",
+        "aliases",
+        "references"
+      ]
+    }
+  ],
+  "removed": []
+}

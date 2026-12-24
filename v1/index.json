@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:28:03.569025387Z",
+  "generatedAt": "2026-12-24T10:44:27.598802548Z",
   "products": [
     {
       "id": "airflow",
@@ -412,7 +412,7 @@
         "docker.gitea.com/gitea"
       ],
       "shard": "products/gitea.json",
-      "sha256": "4bb835e0da7d170995c442db1421c39fbbfe35ba23e67ab7dc7b89e2dfd321ed",
+      "sha256": "ba670d9b3e24ef5642d1c0fc2f25e4e479e50d43ba1dc11c9240f11b6f6451fa",
       "vulnCount": 161
     },
     {
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "55e358297e6506bd767549c9576d3c187642fc56067c9b4b5ee300163126d403"
+    "sha256": "f500204827654dd95eb6ce9bd81019d41c46fc64d227b7a985c17f92f789cb3a"
   }
 }
