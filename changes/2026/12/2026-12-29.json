@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-29",
+  "added": [
+    {
+      "product": "haproxy",
+      "id": "CVE-2025-32464",
+      "severity": "HIGH"
+    },
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-158572",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-158573",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-158614",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-33555",
+      "severity": "MEDIUM",
+      "fields": [
+        "affected"
+      ]
+    }
+  ],
+  "removed": []
+}

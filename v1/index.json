@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T11:55:41.849047503Z",
+  "generatedAt": "2026-12-29T11:26:31.916203923Z",
   "products": [
     {
       "id": "airflow",
@@ -459,8 +459,8 @@
         "docker.io/haproxytech/haproxy-debian"
       ],
       "shard": "products/haproxy.json",
-      "sha256": "549a6ac4a71f81ec28d719aaf41c93dda622e462f2f2ae3614cf9a4707cd994a",
-      "vulnCount": 34
+      "sha256": "881dac2a59287af183efd13b06f3bce972cf3258a1cdb5800df72c2c2c52664c",
+      "vulnCount": 38
     },
     {
       "id": "harbor",
@@ -1273,6 +1273,6 @@
   ],
   "epss": {
     "path": "epss.json",
-    "sha256": "b1764f46b4cb62179c11cb7201730e834747b5fcd6fcfedf7c1755711040d8e7"
+    "sha256": "67da20e8fca66b3218e80e02b304e424fa98975f7151bbe9df8515ef109da619"
   }
 }
