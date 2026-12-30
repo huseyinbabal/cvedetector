@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-30",
+  "added": [],
+  "updated": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2018-8416",
+      "severity": "MEDIUM",
+      "fields": [
+        "summary",
+        "references"
+      ]
+    },
+    {
+      "product": "envoy",
+      "id": "CVE-2026-48042",
+      "severity": "HIGH",
+      "fields": [
+        "references"
+      ]
+    },
+    {
+      "product": "redis",
+      "id": "CVE-2026-23631",
+      "severity": "HIGH",
+      "fields": [
+        "references"
+      ]
+    }
+  ],
+  "removed": []
+}
