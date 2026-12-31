@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "added": [
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-70194",
+      "severity": "MEDIUM"
+    },
+    {
+      "product": "dotnet",
+      "id": "CVE-2026-70196",
+      "severity": "MEDIUM"
+    }
+  ],
+  "updated": [],
+  "removed": []
+}
