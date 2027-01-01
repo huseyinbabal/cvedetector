@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "added": [],
+  "updated": [
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-158572",
+      "severity": "MEDIUM",
+      "fields": [
+        "references"
+      ]
+    },
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-158573",
+      "severity": "MEDIUM",
+      "fields": [
+        "summary",
+        "references"
+      ]
+    },
+    {
+      "product": "haproxy",
+      "id": "CVE-2026-158614",
+      "severity": "MEDIUM",
+      "fields": [
+        "summary",
+        "references"
+      ]
+    }
+  ],
+  "removed": []
+}
